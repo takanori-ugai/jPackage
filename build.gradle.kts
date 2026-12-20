@@ -7,7 +7,7 @@ plugins {
     id("com.gradleup.shadow") version "9.6.1"
     kotlin("jvm") version "2.5.0"
     id("org.panteleyev.jpackageplugin") version "2.1.1"
-    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "org.example"
@@ -85,6 +85,7 @@ tasks {
 
 ktlint {
     verbose.set(true)
+    version.set("2.0.0")
     outputToConsole.set(true)
     coloredOutput.set(true)
     reporters {
